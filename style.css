@@ -1,0 +1,90 @@
+/* Global */
+body {
+  background-color: #f7f9fc;
+  font-family: 'Lora', serif;
+  color: #575f7d;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Container */
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+/* Cards */
+.card-white {
+  background: white;
+  padding: 30px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Text */
+.text-center {
+  text-align: center;
+}
+
+/* Image */
+.img-circle {
+  border-radius: 50%;
+}
+
+.img-shadowed {
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+}
+
+img {
+  width: 120px;
+}
+
+/* Button */
+.btn-blue {
+  background-color: #2ecc71;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+.btn-blue:hover {
+  background-color: #27ae60;
+}
+
+/* List */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline li {
+  display: inline;
+  margin-right: 15px;
+}
+
+.list-inline a {
+  text-decoration: none;
+  color: #6b72e1;
+}
+
+.list-inline a:hover {
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
